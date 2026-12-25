@@ -1,0 +1,14 @@
+{
+  "name": "scenario-e-epss",
+  "version": "1.0.0",
+  "description": "Scenario E: EPSS BLOCK path - bootstrap@4.3.0 CVE-2019-8331 (CVSS 6.1, EPSS >= 0.088)",
+  "main": "index.js",
+  "dependencies": {
+    "express": "4.22.3",
+    "lodash": "4.18.1",
+    "axios": "1.22.0",
+    "dotenv": "16.6.1",
+    "cors": "2.8.6",
+    "bootstrap": "4.3.0"
+  }
+}
